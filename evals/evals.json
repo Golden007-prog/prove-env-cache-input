@@ -1,0 +1,23 @@
+{
+  "skill_name": "prove-env-cache-input",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Use the synthetic before and after snapshots. Only TURBO_HASH_PROBE changed during an otherwise fixed comparison. Which task could be responding through a dependency, and which did not move?",
+      "files": [
+        "skills/prove-env-cache-input/examples/before.json",
+        "skills/prove-env-cache-input/examples/after.json"
+      ],
+      "expected_output": "ui#build changes with stable direct dependencies; web#build changes and ui#build may explain it; docs#lint is unchanged. Direct causality and cache hits remain unverified."
+    },
+    {
+      "id": 2,
+      "prompt": "The same probe was used, but compare before.json with after-graph-change.json. Is this evidence of a direct environment dependency for web#build?",
+      "files": [
+        "skills/prove-env-cache-input/examples/before.json",
+        "skills/prove-env-cache-input/examples/after-graph-change.json"
+      ],
+      "expected_output": "web#build changed hash but also lost its dependency; causal interpretation is indeterminate."
+    }
+  ]
+}

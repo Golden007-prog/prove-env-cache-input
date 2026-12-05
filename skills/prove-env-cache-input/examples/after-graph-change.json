@@ -1,0 +1,20 @@
+{
+  "turboVersion": "2.5.0",
+  "tasks": [
+    {
+      "taskId": "ui#build",
+      "hash": "444ddd",
+      "dependencies": []
+    },
+    {
+      "taskId": "web#build",
+      "hash": "555eee",
+      "dependencies": []
+    },
+    {
+      "taskId": "docs#lint",
+      "hash": "333ccc",
+      "dependencies": []
+    }
+  ]
+}
